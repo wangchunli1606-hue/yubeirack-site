@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资料中心 — YubeiRack</title>
+<meta name="description" content="YubeiRack 转向器/方向机厂家直供：206 款车型（日产/东风系与长城/哈弗/欧拉/坦克全系），OE 号精确匹配，新件/再制造/旧件加工三档供货。">
+<meta name="theme-color" content="#063B78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23063B78'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EYR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* 内页共用增强 — 科技蓝红白 */
+.page-hero{position:relative;overflow:hidden;color:#fff;border-bottom:1px solid rgba(255,255,255,.1);padding:52px 0 46px;background:radial-gradient(600px 300px at 85% 0%,rgba(30,155,216,.4),transparent 65%),radial-gradient(400px 260px at 5% 100%,rgba(232,0,18,.18),transparent 60%),linear-gradient(135deg,#071A32,#0A2447 55%,#0B3B6E)}
+.page-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent);mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent);pointer-events:none}
+.page-hero>*{position:relative;z-index:2}
+.page-hero h1{font-size:34px;color:#fff;letter-spacing:-1px;background:linear-gradient(90deg,#fff,#8fd8ff);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.page-hero p{color:#dceaf7;font-size:15.5px;max-width:760px;margin-top:10px}
+.crumb{font-size:12.5px;color:#a9c6e4;margin-bottom:14px}
+.crumb a{color:#7fe0ff}
+.crumb a:hover{text-decoration:underline}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:26px;color:var(--accent);letter-spacing:-1px}
+.stat span{font-size:12.5px;color:var(--muted)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.toolbar input,.toolbar select{padding:10px 13px;border:1px solid var(--line2);border-radius:8px;font-size:14px;font-family:inherit;outline:none;color:var(--ink)}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--brand2);box-shadow:0 0 0 3px rgba(30,155,216,.12)}
+.toolbar .q{flex:1;min-width:220px}
+.toolbar .cnt{font-size:13px;color:var(--muted);margin-left:auto}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:#fff;border:1px solid var(--line2);border-radius:100px;padding:6px 13px;font-size:12.5px;color:var(--ink2);cursor:pointer;font-weight:600;transition:.15s}
+.chip:hover{border-color:var(--brand2);color:var(--brand2)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.tbl-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:var(--soft2);color:var(--brand);font-size:12.5px;font-weight:700;position:sticky;top:0;z-index:2}
+tbody tr:hover{background:#fafcff}
+tbody tr:last-child td{border-bottom:0}
+.oe-tag{display:inline-block;background:#FFF0F1;color:#C40010;border:1px solid #FFD6D9;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:700;margin:2px 3px 2px 0;font-family:ui-monospace,Menlo,Consolas,monospace}
+.yb-tag{display:inline-block;background:var(--soft2);color:var(--brand2);border:1px solid #cfe2f3;border-radius:5px;padding:2px 7px;font-size:12px;margin:2px 3px 2px 0}
+.thumb{width:76px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px}
+.noimg{width:76px;height:52px;display:grid;place-items:center;background:var(--soft);border:1px dashed var(--line2);border-radius:6px;color:var(--muted);font-size:11px}
+.brand-cell{font-weight:650;color:var(--brand);white-space:nowrap;min-width:82px}
+.isrc{font-size:11.5px;color:var(--muted);line-height:1.4;max-width:210px}
+.qbtn{display:inline-block;padding:6px 12px;background:var(--accent);color:#fff;border-radius:6px;font-size:12px;font-weight:650;white-space:nowrap}
+.qbtn:hover{background:#C40010}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.gcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.gcard img{width:100%;height:150px;object-fit:contain;background:#fff;padding:10px;border-bottom:1px solid var(--line)}
+.gcard .gb{padding:14px 15px 16px}
+.gcard .gm{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.gcard .go{font-size:12px;color:var(--accent);font-family:ui-monospace,Menlo,monospace;font-weight:700;word-break:break-all;line-height:1.5}
+.gcard .gy{font-size:12px;color:var(--muted);margin-top:6px}
+.doc-list{display:grid;gap:14px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start;transition:.2s}
+.doc:hover{border-color:#1E9BD8;box-shadow:var(--shadow)}
+.doc-ic{width:42px;height:42px;flex:0 0 42px;border-radius:10px;background:var(--soft2);color:var(--brand2);display:grid;place-items:center;font-size:20px}
+.doc h3{font-size:16px;color:var(--brand);margin-bottom:6px}
+.doc p{font-size:13.5px;color:var(--muted);margin:0 0 10px;line-height:1.65}
+.doc a{color:var(--accent);font-size:13px;font-weight:650;border-bottom:1px solid rgba(232,0,18,.35)}
+.doc a:hover{color:#C40010}
+.empty{padding:48px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:980px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.tbl-wrap{overflow-x:auto}table{min-width:760px}}
+@media(max-width:600px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}.page-hero h1{font-size:27px}}
+</style>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+  <div>广州豫北方圆贸易有限公司 · 转向器 / 方向机厂家直供</div>
+  <div class="topbar-links"><a href="mailto:sales@yubeirack.com">sales@yubeirack.com</a><a href="contact.html">电话询价</a><a href="products.html">产品目录</a></div>
+</div></div>
+<header class="hd"><div class="hd-in">
+  <a class="logo" href="index.html"><img src="assets/logo-yubei.png" alt="YU BEI 转向系统 logo"><span class="logo-txt"><b>YubeiRack</b><small>转向器 · 厂家直供</small></span></a>
+  <nav class="nav" id="nav">
+    <a href="index.html" data-k="index">首页</a>
+    <a href="products.html" data-k="products">车型/产品库</a>
+    <a href="oe.html" data-k="oe">OE 查询</a>
+    <a href="gallery.html" data-k="gallery">产品图片</a>
+    <a href="resources.html" data-k="resources">资料中心</a>
+    <a href="about.html" data-k="about">关于我们</a>
+    <a href="contact.html" class="nav-cta" data-k="contact">获取报价</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+</div></header>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">首页</a> / 资料中心</div>
+  <h1>资料中心</h1>
+  <p>查 OE 号的常用工具、供货档位说明、以及做方向机出口常见资质问答，集中放在这里。需要哪份资料的详细版，<a href="contact.html" style="color:var(--accent)">留言告诉我们</a>。</p>
+</div></section>
+
+<section class="searchsec" id="quicksearch"><div class="wrap">
+  <div class="search-card">
+    <div class="search-head">
+      <div><h2>多维检索 · 精准锁定适配型号</h2><p>支持 OE 号、车型及 VIN 车架号三种检索，系统核验适配关系后提供分级报价。</p></div>
+      <span class="search-badge">✓ 17 位 VIN 自动校验 · 人工技术复核</span>
+    </div>
+    <div class="tabs" role="tablist" aria-label="查询方式">
+      <button type="button" class="tab on" data-mode="oe" role="tab" aria-selected="true">按 OE 号</button>
+      <button type="button" class="tab" data-mode="car" role="tab" aria-selected="false">按车型</button>
+      <button type="button" class="tab" data-mode="vin" role="tab" aria-selected="false">按车架号 VIN</button>
+    </div>
+    <form class="search-form" id="quickSearchForm" novalidate>
+      <div class="field">
+        <label for="qsInput" id="qsLabel">旧件 OE 号 / 原厂零件编号</label>
+        <input type="text" id="qsInput" placeholder="例如 A2054605401 或 48001-EW700" autocomplete="off">
+        <p class="hint" id="qsHint">可读取旧件铭牌、标签或条码信息，支持带/不带分隔符检索。</p>
+      </div>
+      <button type="submit" class="btn btn-primary">查适配并询价 <span class="arw">→</span></button>
+    </form>
+    <p class="search-foot">车架号（VIN）为 17 位字母数字编码，不含 I / O / Q，通常位于挡风玻璃左下角、驾驶侧门框铭牌或行驶证。提交后由技术团队核验适配车型并回传报价。</p>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="sec-head"><div class="sec-kicker">OE 查询工具</div><h2>常用查号入口</h2><p>按车型 / VIN / OE 号互查。国产日产、启辰、风神以自有车型库与报价表为准，海外车型可用下列工具交叉验证。</p></div>
+  <div class="doc-list">
+    <div class="doc"><div class="doc-ic">1</div><div><h3>本站车型 / OE 库</h3><p>已收录 206 款车型（覆盖日产 / 东风系与长城 / 哈弗 / 欧拉 / 坦克等全系）的 OE 号、厂家型号与适配年款，支持实时搜索筛选。国产车型以此为准。</p><a href="oe.html">进入 OE 查询 →</a></div></div>
+    <div class="doc"><div class="doc-ic">2</div><div><h3>博世 eCat 配件目录</h3><p>catalogue.bosch-trading.com.cn（微信「博世汽车售后」→工具箱→配件目录），VIN / 车型 / OE 互搜，含转向系统，力洋库 10 万+ 车型。</p><a href="https://catalogue.bosch-trading.com.cn" target="_blank" rel="noopener">访问博世 eCat ↗</a></div></div>
+    <div class="doc"><div class="doc-ic">3</div><div><h3>采埃孚 ZF 售后目录</h3><p>aftermarket.zf.com/zh/catalog/，按件号或车型查，结果含 OE 号 / EAN / 交叉号 / 适配车型。</p><a href="https://aftermarket.zf.com/zh/catalog/" target="_blank" rel="noopener">访问 ZF 目录 ↗</a></div></div>
+    <div class="doc"><div class="doc-ic">4</div><div><h3>7ZAP / TecDoc 等海外库</h3><p>7zap.com（偏欧美日系，VIN 解码强）；TecDoc（最权威交叉库）；恒隆 hl-powersteering.com（按品牌筛车型+OEM）。国产长城/启辰覆盖弱，需以自有数据为准。</p><a href="https://www.7zap.com/en/" target="_blank" rel="noopener">访问 7ZAP ↗</a></div></div>
+  </div>
+</div></section>
+<section style="background:var(--soft)"><div class="wrap">
+  <div class="sec-head"><div class="sec-kicker">供货说明</div><h2>三档供货与适配原则</h2></div>
+  <div class="why" style="border-radius:14px"><div class="wrap" style="padding:32px 28px">
+    <div class="why-grid">
+      <div class="why-item"><h3>新件</h3><p>全新成品，按 OE 号与原车规格供货，适合要求全新件的客户与渠道。</p></div>
+      <div class="why-item"><h3>再制造件（含旧件）</h3><p>以合格旧件为芯再制造，性能接近新件，性价比高，需按档位确认。</p></div>
+      <div class="why-item"><h3>旧件加工</h3><p>客户提供旧件加工翻新，按件计价，适合有旧件回收渠道的修理厂与经销商。</p></div>
+    </div>
+    <div class="why-note">适配原则：以旧件铭牌上的 OE 号为准，配合车型 + 年款 + 左右舵确认。本站 OE 号用于适配参考，下单前我们会再核对一次实物型号。</div>
+  </div></div>
+</div></section>
+<section><div class="wrap">
+  <div class="sec-head"><div class="sec-kicker">资质问答</div><h2>做方向机，需要哪些认证？</h2><p>常见问题简版；完整的三家对标企业资质核查与取证路线，见工作区报告《方向机资质认证核查与取证路线报告》。</p></div>
+  <div class="doc-list">
+    <div class="doc"><div class="doc-ic">Q</div><div><h3>方向机在国内要办 CCC 强制认证吗？</h3><p>不需要。转向器 / 方向机不在国内 CCC 强制认证目录（车辆安全附件 13 种里没有转向器）。网上「转向器已纳入 3C」的说法是营销软文，不可信。</p></div></div>
+    <div class="doc"><div class="doc-ic">Q</div><div><h3>体系认证看什么？</h3><p>ISO9001 是基础门槛（贸易公司也能办）；IATF16949 是汽车行业金标准，但按规则只发给有制造现场的工厂，贸易公司办不了——由生产厂持有，我们可提供工厂证书编号供核验。</p></div></div>
+    <div class="doc"><div class="doc-ic">Q</div><div><h3>出口到不同国家要哪些准入？</h3><p>欧盟 CE + EMC、中东 SASO/SABER、巴西 INMETRO、俄罗斯 EAC、韩国 KC 等按目的国和订单补办；环保合规涉及 ELV / RoHS / REACH。美国方向机不在 DOT 清单，但客户常要第三方检测报告。</p></div></div>
+  </div>
+</div></section>
+<footer class="ft"><div class="wrap"><div class="ft-grid">
+  <div><div class="ft-brand">Yubei<span>Rack</span></div><p style="color:#b8d0e6;font-size:13px;line-height:1.7">源头工厂货源，专注转向器 / 方向机售后市场。按 OE 号与车型精确匹配，提供新件 / 再制造件 / 旧件加工三档供货。</p><p style="color:#92b4d2;font-size:12px">主体：广州豫北方圆贸易有限公司</p></div>
+  <div><h4>产品与查询</h4><ul>
+    <li><a href="products.html">车型 / 产品库（206款）</a></li><li><a href="oe.html">OE 号查询</a></li>
+    <li><a href="gallery.html">产品图片库</a></li><li><a href="resources.html">资料中心</a></li></ul></div>
+  <div><h4>服务</h4><ul>
+    <li><a href="about.html">关于我们</a></li><li><a href="contact.html">获取报价</a></li>
+    <li><a href="contact.html?oe=">按 OE 询价</a></li><li><a href="index.html#how">询价流程</a></li></ul></div>
+  <div><h4>联系</h4><ul>
+    <li><a href="mailto:sales@yubeirack.com">sales@yubeirack.com</a></li><li><a href="contact.html">电话询价</a></li>
+    <li><a href="contact.html">在线留言</a></li></ul></div>
+</div><div class="ft-bot"><span>© 2026 YubeiRack · 汽车转向器 / 方向机厂家直供</span></div>
+  <span>本站仅提供售后配件信息与询价撮合，所述 OE 号用于适配参考</span></div></footer>
+<script>
+(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open')})});
+var cur=document.querySelector('.nav a[data-k="resources"]'); if(cur)cur.classList.add('on');
+})();
+</script>
+<script>
+function oeTags(arr){return (arr||[]).map(function(o){return '<span class="oe-tag">'+esc(o)+'</span>'}).join('')}
+function ybTags(s){if(!s)return '<span style="color:#94a3b8;font-size:12px">—</span>';return ''.split.call(0);}
+function yb(s){if(!s)return '<span style="color:#94a3b0;font-size:12px">—</span>';return s.split('/').map(function(x){return '<span class="yb-tag">'+esc(x.trim())+'</span>'}).join('')}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function e(s){return esc(s)}
+function norm(s){return String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
+function qurl(oe){return 'contact.html?oe='+encodeURIComponent(oe)}
+/* 内页统一检索卡：OE / 车型 / VIN，VIN 17 位校验后跳询价页预填 */
+(function(){
+  var f=document.getElementById('quickSearchForm'); if(!f)return;
+  var input=document.getElementById('qsInput'),label=document.getElementById('qsLabel'),
+      hint=document.getElementById('qsHint'),tabs=f.parentNode.querySelectorAll('.tab');
+  var cfg={
+    oe :{label:'旧件 OE 号 / 原厂零件编号',ph:'例如 A2054605401 或 48001-EW700',hint:'可读取旧件铭牌、标签或条码信息，支持带/不带分隔符检索。',key:'oe'},
+    car:{label:'车型 + 年款 + 排量',ph:'例如 轩逸 2019 1.6L CVT',hint:'信息越完整匹配越精准：年款、驱动形式与排量可缩小核验范围。',key:'car'},
+    vin:{label:'车架号 VIN（17 位）',ph:'例如 WDD2051234F123456',hint:'17 位字母数字编码，不含 I / O / Q；可在挡风玻璃左下角或门框铭牌查看。',key:'vin'}
+  };
+  var mode='oe';
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+      t.classList.add('on');t.setAttribute('aria-selected','true');
+      mode=t.getAttribute('data-mode');var c=cfg[mode];
+      label.textContent=c.label;input.placeholder=c.ph;hint.textContent=c.hint;
+      hint.classList.remove('bad');input.classList.remove('err');input.value='';input.focus();
+    });
+  });
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();var v=input.value.trim();
+    hint.classList.remove('bad');input.classList.remove('err');
+    if(!v){hint.textContent='请先输入'+(mode==='vin'?'17 位车架号':mode==='car'?'车型信息':'OE 号')+'。';hint.classList.add('bad');input.classList.add('err');input.focus();return;}
+    if(mode==='vin'&&!/^(?:(?![IOQ])[A-Z0-9]){17}$/i.test(v)){
+      hint.textContent='VIN 必须为 17 位字母数字，且不含 I / O / Q。请核对后重试。';hint.classList.add('bad');input.classList.add('err');input.focus();return;
+    }
+    window.location.href='contact.html?'+cfg[mode].key+'='+encodeURIComponent(v);
+  });
+})();
+</script>
+<script>
+
+</script>
+</body></html>

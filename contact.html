@@ -1,208 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Request a Quote — EPS Steering Racks | YubeiRack</title>
-<meta name="description" content="Send your OE number or VIN for fitment confirmation, available grades and a quotation. EPS racks, columns and hydraulic steering racks for the aftermarket.">
-<link rel="canonical" href="https://yubeirack.com/contact.html">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0b3b5e">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="YubeiRack">
-<meta property="og:title" content="Request a Quote — EPS Steering Racks | YubeiRack">
-<meta property="og:description" content="Send your OE number or VIN for fitment confirmation and a quotation.">
-<meta property="og:url" content="https://yubeirack.com/contact.html">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ContactPage",
-  "name": "Request a quote",
-  "url": "https://yubeirack.com/contact.html",
-  "mainEntity": {
-    "@type": "Organization",
-    "name": "Guangzhou Yubei Fangyuan Trading Co., Ltd.",
-    "email": "sales@yubeirack.com",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "sales",
-      "email": "sales@yubeirack.com",
-      "availableLanguage": ["en", "zh"]
-    }
-  }
-}
+<title>获取报价 — YubeiRack</title>
+<meta name="description" content="YubeiRack 转向器/方向机厂家直供：206 款车型（日产/东风系与长城/哈弗/欧拉/坦克全系），OE 号精确匹配，新件/再制造/旧件加工三档供货。">
+<meta name="theme-color" content="#063B78">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23063B78'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EYR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* 内页共用增强 — 科技蓝红白 */
+.page-hero{position:relative;overflow:hidden;color:#fff;border-bottom:1px solid rgba(255,255,255,.1);padding:52px 0 46px;background:radial-gradient(600px 300px at 85% 0%,rgba(30,155,216,.4),transparent 65%),radial-gradient(400px 260px at 5% 100%,rgba(232,0,18,.18),transparent 60%),linear-gradient(135deg,#071A32,#0A2447 55%,#0B3B6E)}
+.page-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent);mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent);pointer-events:none}
+.page-hero>*{position:relative;z-index:2}
+.page-hero h1{font-size:34px;color:#fff;letter-spacing:-1px;background:linear-gradient(90deg,#fff,#8fd8ff);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.page-hero p{color:#dceaf7;font-size:15.5px;max-width:760px;margin-top:10px}
+.crumb{font-size:12.5px;color:#a9c6e4;margin-bottom:14px}
+.crumb a{color:#7fe0ff}
+.crumb a:hover{text-decoration:underline}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.stat b{display:block;font-size:26px;color:var(--accent);letter-spacing:-1px}
+.stat span{font-size:12.5px;color:var(--muted)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.toolbar input,.toolbar select{padding:10px 13px;border:1px solid var(--line2);border-radius:8px;font-size:14px;font-family:inherit;outline:none;color:var(--ink)}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--brand2);box-shadow:0 0 0 3px rgba(30,155,216,.12)}
+.toolbar .q{flex:1;min-width:220px}
+.toolbar .cnt{font-size:13px;color:var(--muted);margin-left:auto}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.chip{background:#fff;border:1px solid var(--line2);border-radius:100px;padding:6px 13px;font-size:12.5px;color:var(--ink2);cursor:pointer;font-weight:600;transition:.15s}
+.chip:hover{border-color:var(--brand2);color:var(--brand2)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.tbl-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:var(--soft2);color:var(--brand);font-size:12.5px;font-weight:700;position:sticky;top:0;z-index:2}
+tbody tr:hover{background:#fafcff}
+tbody tr:last-child td{border-bottom:0}
+.oe-tag{display:inline-block;background:#FFF0F1;color:#C40010;border:1px solid #FFD6D9;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:700;margin:2px 3px 2px 0;font-family:ui-monospace,Menlo,Consolas,monospace}
+.yb-tag{display:inline-block;background:var(--soft2);color:var(--brand2);border:1px solid #cfe2f3;border-radius:5px;padding:2px 7px;font-size:12px;margin:2px 3px 2px 0}
+.thumb{width:76px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px}
+.noimg{width:76px;height:52px;display:grid;place-items:center;background:var(--soft);border:1px dashed var(--line2);border-radius:6px;color:var(--muted);font-size:11px}
+.brand-cell{font-weight:650;color:var(--brand);white-space:nowrap;min-width:82px}
+.isrc{font-size:11.5px;color:var(--muted);line-height:1.4;max-width:210px}
+.qbtn{display:inline-block;padding:6px 12px;background:var(--accent);color:#fff;border-radius:6px;font-size:12px;font-weight:650;white-space:nowrap}
+.qbtn:hover{background:#C40010}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.gcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.gcard img{width:100%;height:150px;object-fit:contain;background:#fff;padding:10px;border-bottom:1px solid var(--line)}
+.gcard .gb{padding:14px 15px 16px}
+.gcard .gm{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:5px}
+.gcard .go{font-size:12px;color:var(--accent);font-family:ui-monospace,Menlo,monospace;font-weight:700;word-break:break-all;line-height:1.5}
+.gcard .gy{font-size:12px;color:var(--muted);margin-top:6px}
+.doc-list{display:grid;gap:14px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start;transition:.2s}
+.doc:hover{border-color:#1E9BD8;box-shadow:var(--shadow)}
+.doc-ic{width:42px;height:42px;flex:0 0 42px;border-radius:10px;background:var(--soft2);color:var(--brand2);display:grid;place-items:center;font-size:20px}
+.doc h3{font-size:16px;color:var(--brand);margin-bottom:6px}
+.doc p{font-size:13.5px;color:var(--muted);margin:0 0 10px;line-height:1.65}
+.doc a{color:var(--accent);font-size:13px;font-weight:650;border-bottom:1px solid rgba(232,0,18,.35)}
+.doc a:hover{color:#C40010}
+.empty{padding:48px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:980px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.tbl-wrap{overflow-x:auto}table{min-width:760px}}
+@media(max-width:600px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}.page-hero h1{font-size:27px}}
+</style>
+</head><body>
+<div class="topbar"><div class="topbar-in">
+  <div>广州豫北方圆贸易有限公司 · 转向器 / 方向机厂家直供</div>
+  <div class="topbar-links"><a href="mailto:sales@yubeirack.com">sales@yubeirack.com</a><a href="contact.html">电话询价</a><a href="products.html">产品目录</a></div>
+</div></div>
+<header class="hd"><div class="hd-in">
+  <a class="logo" href="index.html"><img src="assets/logo-yubei.png" alt="YU BEI 转向系统 logo"><span class="logo-txt"><b>YubeiRack</b><small>转向器 · 厂家直供</small></span></a>
+  <nav class="nav" id="nav">
+    <a href="index.html" data-k="index">首页</a>
+    <a href="products.html" data-k="products">车型/产品库</a>
+    <a href="oe.html" data-k="oe">OE 查询</a>
+    <a href="gallery.html" data-k="gallery">产品图片</a>
+    <a href="resources.html" data-k="resources">资料中心</a>
+    <a href="about.html" data-k="about">关于我们</a>
+    <a href="contact.html" class="nav-cta" data-k="contact">获取报价</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+</div></header>
+<section class="page-hero"><div class="wrap">
+  <div class="crumb"><a href="index.html">首页</a> / 获取报价</div>
+  <h1>获取报价</h1>
+  <p>把型号信息发过来，我们按 OE 号确认适配、档位与交期，然后报价。带 OE 号进来的询价会预填在下方。</p>
+</div></section>
+<section><div class="wrap" style="max-width:860px">
+  <div class="doc-list">
+    <div class="doc"><div class="doc-ic">✉</div><div><h3>邮件询价（推荐）</h3><p>把 OE 号 / 车型年款 / 数量 / 需要的档位（新件 / 再制造 / 旧件加工）发到下面邮箱，我们回复确认型号与报价。</p><a href="mailto:sales@yubeirack.com?subject=%E8%BD%AC%E5%90%91%E5%99%A8%E8%AF%A2%E4%BB%B7">sales@yubeirack.com →</a></div></div>
+    <div class="doc"><div class="doc-ic">✎</div><div><h3>在线留言（生成邮件）</h3><p>填好下面的表单，点按钮会生成一封填好的邮件，用你自己的邮箱客户端发出即可。</p></div></div>
+  </div>
+  <div style="background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:20px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div><label style="display:block;font-size:13px;font-weight:650;margin-bottom:6px">OE 号 / 零件号</label><input id="f_oe" style="width:100%;padding:11px 13px;border:1px solid var(--line2);border-radius:8px;font-family:inherit" placeholder="如 48001-5US0A"></div>
+      <div><label style="display:block;font-size:13px;font-weight:650;margin-bottom:6px">车型 + 年款</label><input id="f_car" style="width:100%;padding:11px 13px;border:1px solid var(--line2);border-radius:8px;font-family:inherit" placeholder="如 轩逸经典 2015"></div>
+      <div><label style="display:block;font-size:13px;font-weight:650;margin-bottom:6px">数量</label><input id="f_qty" style="width:100%;padding:11px 13px;border:1px solid var(--line2);border-radius:8px;font-family:inherit" placeholder="如 20 台"></div>
+      <div><label style="display:block;font-size:13px;font-weight:650;margin-bottom:6px">供货档位</label><select id="f_grade" style="width:100%;padding:11px 13px;border:1px solid var(--line2);border-radius:8px;font-family:inherit"><option>新件</option><option>再制造件（含旧件）</option><option>旧件加工</option><option>待推荐</option></select></div>
+    </div>
+    <div style="margin-top:14px"><label style="display:block;font-size:13px;font-weight:650;margin-bottom:6px">补充说明 / 车架号</label><textarea id="f_msg" rows="4" style="width:100%;padding:11px 13px;border:1px solid var(--line2);border-radius:8px;font-family:inherit;resize:vertical" placeholder="左右舵、是否带电机、旧件照片情况、目的国家等"></textarea></div>
+    <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap"><a id="send" href="mailto:sales@yubeirack.com" class="btn btn-primary">生成询价邮件 →</a><span style="font-size:12.5px;color:var(--muted);align-self:center">邮件主题与内容自动填好，点开后直接发送即可</span></div>
+  </div>
+</div></section>
+<footer class="ft"><div class="wrap"><div class="ft-grid">
+  <div><div class="ft-brand">Yubei<span>Rack</span></div><p style="color:#b8d0e6;font-size:13px;line-height:1.7">源头工厂货源，专注转向器 / 方向机售后市场。按 OE 号与车型精确匹配，提供新件 / 再制造件 / 旧件加工三档供货。</p><p style="color:#92b4d2;font-size:12px">主体：广州豫北方圆贸易有限公司</p></div>
+  <div><h4>产品与查询</h4><ul>
+    <li><a href="products.html">车型 / 产品库（206款）</a></li><li><a href="oe.html">OE 号查询</a></li>
+    <li><a href="gallery.html">产品图片库</a></li><li><a href="resources.html">资料中心</a></li></ul></div>
+  <div><h4>服务</h4><ul>
+    <li><a href="about.html">关于我们</a></li><li><a href="contact.html">获取报价</a></li>
+    <li><a href="contact.html?oe=">按 OE 询价</a></li><li><a href="index.html#how">询价流程</a></li></ul></div>
+  <div><h4>联系</h4><ul>
+    <li><a href="mailto:sales@yubeirack.com">sales@yubeirack.com</a></li><li><a href="contact.html">电话询价</a></li>
+    <li><a href="contact.html">在线留言</a></li></ul></div>
+</div><div class="ft-bot"><span>© 2026 YubeiRack · 汽车转向器 / 方向机厂家直供</span></div>
+  <span>本站仅提供售后配件信息与询价撮合，所述 OE 号用于适配参考</span></div></footer>
+<script>
+(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
+document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open')})});
+var cur=document.querySelector('.nav a[data-k="contact"]'); if(cur)cur.classList.add('on');
+})();
 </script>
-</head>
-<body>
+<script>
+function oeTags(arr){return (arr||[]).map(function(o){return '<span class="oe-tag">'+esc(o)+'</span>'}).join('')}
+function ybTags(s){if(!s)return '<span style="color:#94a3b8;font-size:12px">—</span>';return ''.split.call(0);}
+function yb(s){if(!s)return '<span style="color:#94a3b0;font-size:12px">—</span>';return s.split('/').map(function(x){return '<span class="yb-tag">'+esc(x.trim())+'</span>'}).join('')}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function e(s){return esc(s)}
+function norm(s){return String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'')}
+function qurl(oe){return 'contact.html?oe='+encodeURIComponent(oe)}
+/* 内页统一检索卡：OE / 车型 / VIN，VIN 17 位校验后跳询价页预填 */
+(function(){
+  var f=document.getElementById('quickSearchForm'); if(!f)return;
+  var input=document.getElementById('qsInput'),label=document.getElementById('qsLabel'),
+      hint=document.getElementById('qsHint'),tabs=f.parentNode.querySelectorAll('.tab');
+  var cfg={
+    oe :{label:'旧件 OE 号 / 原厂零件编号',ph:'例如 A2054605401 或 48001-EW700',hint:'可读取旧件铭牌、标签或条码信息，支持带/不带分隔符检索。',key:'oe'},
+    car:{label:'车型 + 年款 + 排量',ph:'例如 轩逸 2019 1.6L CVT',hint:'信息越完整匹配越精准：年款、驱动形式与排量可缩小核验范围。',key:'car'},
+    vin:{label:'车架号 VIN（17 位）',ph:'例如 WDD2051234F123456',hint:'17 位字母数字编码，不含 I / O / Q；可在挡风玻璃左下角或门框铭牌查看。',key:'vin'}
+  };
+  var mode='oe';
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+      t.classList.add('on');t.setAttribute('aria-selected','true');
+      mode=t.getAttribute('data-mode');var c=cfg[mode];
+      label.textContent=c.label;input.placeholder=c.ph;hint.textContent=c.hint;
+      hint.classList.remove('bad');input.classList.remove('err');input.value='';input.focus();
+    });
+  });
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();var v=input.value.trim();
+    hint.classList.remove('bad');input.classList.remove('err');
+    if(!v){hint.textContent='请先输入'+(mode==='vin'?'17 位车架号':mode==='car'?'车型信息':'OE 号')+'。';hint.classList.add('bad');input.classList.add('err');input.focus();return;}
+    if(mode==='vin'&&!/^(?:(?![IOQ])[A-Z0-9]){17}$/i.test(v)){
+      hint.textContent='VIN 必须为 17 位字母数字，且不含 I / O / Q。请核对后重试。';hint.classList.add('bad');input.classList.add('err');input.focus();return;
+    }
+    window.location.href='contact.html?'+cfg[mode].key+'='+encodeURIComponent(v);
+  });
+})();
+</script>
+<script>
 
-<header class="hd">
-  <div class="hd-in">
-    <a class="logo" href="index.html" aria-label="YubeiRack home">
-      <span class="logo-mark">YR</span><span class="logo-txt">Yubei<span>Rack</span></span>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="about.html">About</a>
-      <a href="contact.html" class="on">Contact</a>
-      <a class="nav-shop" href="https://shop.yubeirack.com" target="_blank" rel="noopener">Wholesale Shop <span aria-hidden="true">↗</span></a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span></button>
-  </div>
-</header>
+(function(){
+  var p=new URLSearchParams(location.search);
+  if(p.get('oe'))document.getElementById('f_oe').value=p.get('oe');
+  if(p.get('car'))document.getElementById('f_car').value=p.get('car');
+  if(p.get('vin'))document.getElementById('f_msg').value='VIN：'+p.get('vin');
+  document.getElementById('send').addEventListener('click',function(){
+    var oe=document.getElementById('f_oe').value.trim(),car=document.getElementById('f_car').value.trim(),
+        qty=document.getElementById('f_qty').value.trim(),grade=document.getElementById('f_grade').value,
+        msg=document.getElementById('f_msg').value.trim();
+    var subj='转向器询价'+(oe?' - '+oe:'');
+    var body='您好，我想咨询以下转向器/方向机：\n\nOE号：'+(oe||'未提供')+'\n车型年款：'+(car||'未提供')+'\n数量：'+(qty||'未提供')+'\n供货档位：'+grade+'\n补充说明：'+(msg||'无')+'\n\n请确认适配型号与报价，谢谢。';
+    this.href='mailto:sales@yubeirack.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  });
+})();
 
-<div class="phead">
-  <div class="wrap">
-    <div class="crumbs"><a href="index.html">Home</a> / Contact</div>
-    <h1>Request a steering rack quote</h1>
-    <p>One OE number is enough to start. Add the vehicle, grade and quantity and we can usually answer within one business day.</p>
-  </div>
-</div>
-
-<section>
-  <div class="wrap">
-    <div class="two two--wide">
-
-      <form class="form" id="leadForm" novalidate>
-        <h2 style="font-size:20px;margin-bottom:6px">Quote request</h2>
-        <p style="font-size:13px;color:#64748b;margin-bottom:22px">Fields marked <span style="color:#e2621b">*</span> are required.</p>
-
-        <div class="row">
-          <div class="field">
-            <label for="f_name">Your name</label>
-            <input type="text" id="f_name" name="name" placeholder="First and last name" autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="f_company">Company</label>
-            <input type="text" id="f_company" name="company" placeholder="Workshop, distributor, importer…" autocomplete="organization">
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="field">
-            <label for="f_mail">Email <span class="req">*</span></label>
-            <input type="email" id="f_mail" name="email" required placeholder="you@company.com" autocomplete="email">
-          </div>
-          <div class="field">
-            <label for="f_dest">Destination country / port</label>
-            <input type="text" id="f_dest" name="destination" placeholder="e.g. Hamburg, Germany">
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="field">
-            <label for="f_oe">OE number <span class="req">*</span></label>
-            <input type="text" id="f_oe" name="oe" required placeholder="e.g. 3411110XKV08A">
-          </div>
-          <div class="field">
-            <label for="f_vehicle">Vehicle model / year / VIN</label>
-            <input type="text" id="f_vehicle" name="vehicle" placeholder="e.g. Haval H9 2017, or last 8 of VIN">
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="field">
-            <label for="f_grade">Preferred grade</label>
-            <select id="f_grade" name="grade">
-              <option>New</option>
-              <option>Remanufactured (core exchange)</option>
-              <option>Rebuild service (my own unit)</option>
-              <option>Not sure — please advise</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f_qty">Quantity</label>
-            <input type="text" id="f_qty" name="qty" placeholder="e.g. 20 pcs">
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="f_note">Anything else</label>
-          <textarea id="f_note" name="notes" placeholder="Cross reference numbers, left/right-hand drive, photos of the unit, packaging or labelling requirements…"></textarea>
-        </div>
-
-        <div class="form-foot">
-          <p>Submitting opens your email application with everything filled in. Nothing is stored on this site and no account is needed.</p>
-          <button type="submit" class="btn btn-primary">Prepare the inquiry <span class="arw" aria-hidden="true">→</span></button>
-        </div>
-      </form>
-
-      <div>
-        <div class="mailbox">
-          <h3>Or just email us</h3>
-          <p style="margin-bottom:4px">Direct address, no form required:</p>
-          <a class="bigmail" href="mailto:sales@yubeirack.com">sales@yubeirack.com</a>
-          <h3 style="margin-top:4px">What to include</h3>
-          <ul class="checklist">
-            <li>OE number from the unit or parts catalogue</li>
-            <li>Vehicle model, year and market</li>
-            <li>Left-hand or right-hand drive</li>
-            <li>Grade wanted, or ask us to advise</li>
-            <li>Quantity and destination</li>
-          </ul>
-        </div>
-
-        <div class="note" style="margin-top:20px">
-          <b>Response time:</b> typically within one business day (GMT+8, Monday to Saturday). If a number is not in our range we say so instead of quoting a substitute.
-        </div>
-
-        <div class="note note--soft" style="margin-top:14px">
-          <b>Wholesale ordering:</b> repeat and stock orders can be placed in the shop at <a href="https://shop.yubeirack.com" target="_blank" rel="noopener" style="color:#0b3b5e;font-weight:700;border-bottom:1px solid #e2621b">shop.yubeirack.com</a>.
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="sec-soft" style="padding:52px 0">
-  <div class="narrow">
-    <div class="eyebrow" style="text-align:center">Before you send</div>
-    <h2 style="font-size:24px;text-align:center;letter-spacing:-.7px;margin-bottom:26px">Three things that speed up a quote</h2>
-    <div class="steps steps--3">
-      <div class="step"><h3 style="margin-top:10px">A photo of the unit</h3><p>Label, casting number and connector shape often settle fitment faster than a model name.</p></div>
-      <div class="step"><h3 style="margin-top:10px">The market it was sold in</h3><p>The same model can carry different steering hardware by market and model year.</p></div>
-      <div class="step"><h3 style="margin-top:10px">Grade and quantity</h3><p>New, remanufactured or rebuild changes the price, the core requirement and the lead time.</p></div>
-    </div>
-  </div>
-</section>
-
-<footer class="ft">
-  <div class="ft-in">
-    <div>
-      <div class="logo"><span class="logo-mark" style="background:#e2621b">YR</span><span class="logo-txt">Yubei<span style="color:#f79150">Rack</span></span></div>
-      <p>Factory-direct EPS and hydraulic steering for the aftermarket. OE-matched supply, three grades, pricing confirmed by inquiry.</p>
-      <p style="font-size:12px;color:#7391a9">Guangzhou Yubei Fangyuan Trading Co., Ltd. · Est. 2019</p>
-    </div>
-    <div class="ft-col">
-      <b>Products</b>
-      <a href="products.html#ceps">C-EPS column assist</a>
-      <a href="products.html#peps">P-EPS pinion assist</a>
-      <a href="products.html#reps">R-EPS rack assist</a>
-      <a href="products.html#hydraulic">Hydraulic racks</a>
-    </div>
-    <div class="ft-col">
-      <b>Company</b>
-      <a href="about.html">About us</a>
-      <a href="products.html">Catalogue</a>
-      <a href="contact.html">Contact</a>
-      <a class="hl" href="https://shop.yubeirack.com" target="_blank" rel="noopener">Wholesale shop ↗</a>
-    </div>
-    <div class="ft-col">
-      <b>Contact</b>
-      <a href="mailto:sales@yubeirack.com">sales@yubeirack.com</a>
-      <a href="contact.html">Quote form</a>
-    </div>
-  </div>
-  <div class="ft-b">
-    © <span id="year">2026</span> Guangzhou Yubei Fangyuan Trading Co., Ltd. · Independent trading company · Factory-direct supply for the aftermarket.<br>
-    Brand and model names are used for fitment reference only and do not imply affiliation with any vehicle maker.
-  </div>
-</footer>
-
-<script src="assets/site.js" defer></script>
-</body>
-</html>
+</script>
+</body></html>
