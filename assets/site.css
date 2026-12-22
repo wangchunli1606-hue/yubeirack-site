@@ -216,3 +216,33 @@ section{padding:64px 0}
   .trust-in{grid-template-columns:1fr}
   .ft-grid{grid-template-columns:1fr;gap:24px}
 }
+
+
+/* 全站输入框浅色底 + 品牌深蓝字，禁用深色/黑色底板（2026-12-22） */
+input[type="text"],input[type="email"],input[type="tel"],input[type="search"],textarea,select{background:#fff!important;color:var(--brand)!important;border-color:var(--line2)!important}
+input::placeholder,textarea::placeholder{color:#849cb2!important}
+/* 首页主题覆盖 2026-12-22：纯logo + 深蓝玻璃导航 + 浅色搜索框（仅首页生效） */
+body:has(.hero) .hero-chip{width:88px!important;height:88px!important;top:24px!important;opacity:1!important;background:url("logo-yubei.png") no-repeat -20px -18px / 284px 126px!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;display:block!important;animation:chipFloat 4s ease-in-out infinite!important}
+body:has(.hero) .hero-chip .die,body:has(.hero) .hero-chip .pins{display:none!important}
+@keyframes chipFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-7px)}}
+@media(max-width:760px){body:has(.hero) .hero-chip{width:66px!important;height:66px!important;background:url("logo-yubei.png") no-repeat -15px -13.5px / 213px 94.5px!important}}
+body:has(.hero) .hd{background:linear-gradient(180deg,rgba(4,26,58,.95),rgba(7,48,100,.92))!important;backdrop-filter:saturate(150%) blur(16px)!important;-webkit-backdrop-filter:saturate(150%) blur(16px)!important;border-bottom:1px solid rgba(148,214,255,.16)!important}
+body:has(.hero) .hd.scrolled{box-shadow:0 10px 30px -12px rgba(2,20,48,.75)!important}
+body:has(.hero) .hd-in{padding:7px 22px!important}
+body:has(.hero) .logo img{height:32px!important}
+body:has(.hero) .logo b{color:#fff!important}
+body:has(.hero) .logo b span{color:#ff5b66!important}
+body:has(.hero) .logo small{color:#a9c6e0!important}
+body:has(.hero) .nav a{color:#dbe8f5!important}
+body:has(.hero) .nav a:not(.nav-cta):hover{color:#fff!important;background:rgba(57,194,240,.14)!important}
+body:has(.hero) .nav a:not(.nav-cta)::after{background:#ff5b66!important}
+body:has(.hero) .burger span,body:has(.hero) .burger::before,body:has(.hero) .burger::after{background:#fff!important}
+body:has(.hero) .hero-search{background:rgba(255,255,255,.93)!important;border:1px solid rgba(214,231,245,.95)!important;box-shadow:0 22px 50px -20px rgba(2,20,48,.5)!important}
+body:has(.hero) .hs-tabs{background:#eaf3fb!important}
+body:has(.hero) .hs-tab{color:var(--navy)!important}
+body:has(.hero) .hs-tab:hover{color:var(--blue)!important}
+body:has(.hero) .hs-form input{background:#f4f9fe!important;border:1.5px solid #d2e3f2!important;color:var(--navy)!important}
+body:has(.hero) .hs-form input::placeholder{color:#7b95ad!important}
+body:has(.hero) .hs-form input:focus{background:#fff!important;border-color:var(--blue-l)!important;box-shadow:0 0 0 4px rgba(30,155,216,.14)!important}
+body:has(.hero) .hs-form input.err{border-color:var(--red)!important;box-shadow:0 0 0 4px rgba(232,0,18,.1)!important}
+body:has(.hero) .hs-hint{color:#5d7890!important}
