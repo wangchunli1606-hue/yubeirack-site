@@ -29,7 +29,7 @@
 .chip{background:#fff;border:1px solid var(--line2);border-radius:100px;padding:6px 13px;font-size:12.5px;color:var(--ink2);cursor:pointer;font-weight:600;transition:.15s}
 .chip:hover{border-color:var(--brand2);color:var(--brand2)}
 .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
-.tbl-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tbl-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
 th{background:var(--soft2);color:var(--brand);font-size:12.5px;font-weight:700;position:sticky;top:0;z-index:2}
@@ -37,16 +37,19 @@ tbody tr:hover{background:#fafcff}
 tbody tr:last-child td{border-bottom:0}
 .oe-tag{display:inline-block;background:#FFF0F1;color:#C40010;border:1px solid #FFD6D9;border-radius:5px;padding:2px 7px;font-size:12px;font-weight:700;margin:2px 3px 2px 0;font-family:ui-monospace,Menlo,Consolas,monospace}
 .yb-tag{display:inline-block;background:var(--soft2);color:var(--brand2);border:1px solid #cfe2f3;border-radius:5px;padding:2px 7px;font-size:12px;margin:2px 3px 2px 0}
-.thumb{width:76px;height:52px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px}
-.noimg{width:76px;height:52px;display:grid;place-items:center;background:var(--soft);border:1px dashed var(--line2);border-radius:6px;color:var(--muted);font-size:11px}
+.thumb{width:196px;min-width:196px;max-width:none;height:98px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px;cursor:zoom-in;display:block}
+.noimg{width:196px;min-width:196px;height:98px;display:grid;place-items:center;background:var(--soft);border:1px dashed var(--line2);border-radius:6px;color:var(--muted);font-size:11px}
 .brand-cell{font-weight:650;color:var(--brand);white-space:nowrap;min-width:82px}
 .isrc{font-size:11.5px;color:var(--muted);line-height:1.4;max-width:210px}
 .qbtn{display:inline-block;padding:6px 12px;background:var(--accent);color:#fff;border-radius:6px;font-size:12px;font-weight:650;white-space:nowrap}
 .qbtn:hover{background:#C40010}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.gallery.big{grid-template-columns:1fr}
 .gcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
 .gcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.gcard img{width:100%;height:150px;object-fit:contain;background:#fff;padding:10px;border-bottom:1px solid var(--line)}
+.gcard .gzoom{display:block;position:relative;overflow:hidden}
+.gcard .gzoom img{width:100%;height:240px;object-fit:contain;background:#fff;padding:14px;border-bottom:1px solid var(--line);display:block;transition:transform .25s}
+.gallery.big .gzoom img{height:min(62vh,560px);padding:22px}
 .gcard .gb{padding:14px 15px 16px}
 .gcard .gm{font-size:14.5px;font-weight:700;color:var(--ink);margin-bottom:5px}
 .gcard .go{font-size:12px;color:var(--accent);font-family:ui-monospace,Menlo,monospace;font-weight:700;word-break:break-all;line-height:1.5}
@@ -60,7 +63,7 @@ tbody tr:last-child td{border-bottom:0}
 .doc a{color:var(--accent);font-size:13px;font-weight:650;border-bottom:1px solid rgba(232,0,18,.35)}
 .doc a:hover{color:#C40010}
 .empty{padding:48px;text-align:center;color:var(--muted);font-size:14px}
-@media(max-width:980px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.tbl-wrap{overflow-x:auto}table{min-width:760px}}
+@media(max-width:980px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}.tbl-wrap{overflow-x:auto}table{min-width:980px}}
 @media(max-width:600px){.stat-row{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}.page-hero h1{font-size:27px}}
 </style>
 </head><body>
@@ -198,4 +201,5 @@ function qurl(oe){return 'contact.html?oe='+encodeURIComponent(oe)}
 })();
 
 </script>
+<script src="assets/hd-viewer.js"></script>
 </body></html>
